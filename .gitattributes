@@ -2,3 +2,7 @@
 *.iyi text eol=lf
 spec/fixtures/*.txt -text
 markd/h_t_m_l_entities/entities.iyi -text !eol
+
+# GitHub has no iyi language yet (github-linguist/linguist#8424), so read .iyi
+# as Crystal, whose grammar it shares. Drop this once Linguist knows iyi.
+*.iyi linguist-language=Crystal
